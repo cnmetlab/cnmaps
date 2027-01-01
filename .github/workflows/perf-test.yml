@@ -23,7 +23,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: ["ubuntu-latest"]
+        # Preserve the Python 3.9 benchmark on an image with interpreter builds.
+        os: ["ubuntu-24.04"]
         python-version: ["3.9"]
 
     steps:
