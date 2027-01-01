@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1784674296443,
+  "lastUpdate": 1798819832085,
   "repoUrl": "https://github.com/cnmetlab/cnmaps",
   "entries": {
     "cnmaps Benchmark": [
@@ -3729,6 +3729,75 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.000011256196794170366",
             "extra": "mean: 37.95260000174494 usec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "cnmetlab",
+            "username": "cnmetlab"
+          },
+          "committer": {
+            "name": "cnmetlab",
+            "username": "cnmetlab"
+          },
+          "id": "d87b1c4b1733fa036e699c12948519b0ec800ee2",
+          "message": "chore(deps): update sphinx requirement from >=7.4.7 to >=8.1.3",
+          "timestamp": "2026-11-17T12:43:05Z",
+          "url": "https://github.com/cnmetlab/cnmaps/pull/178/commits/d87b1c4b1733fa036e699c12948519b0ec800ee2"
+        },
+        "date": 1798819830077,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_perf.py::test_query_country_boundary",
+            "value": 78.57190595185739,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002033055219162518",
+            "extra": "mean: 12.727195400003666 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_query_foreign_country_boundary",
+            "value": 376.48938915413066,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000463841381877519",
+            "extra": "mean: 2.6561173536569735 msec\nrounds: 82"
+          },
+          {
+            "name": "tests/test_perf.py::test_query_province_boundary",
+            "value": 427.99528366930684,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0001481761037335927",
+            "extra": "mean: 2.3364743448263225 msec\nrounds: 29"
+          },
+          {
+            "name": "tests/test_perf.py::test_draw_map_country",
+            "value": 7.502682769111705,
+            "unit": "iter/sec",
+            "range": "stddev: 0.017699809371523822",
+            "extra": "mean: 133.28565671428447 msec\nrounds: 7"
+          },
+          {
+            "name": "tests/test_perf.py::test_clip_contourf_country",
+            "value": 4.396425976500997,
+            "unit": "iter/sec",
+            "range": "stddev: 0.025144661168721286",
+            "extra": "mean: 227.4574859999973 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_maskout_core",
+            "value": 14168.640831959925,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000008904443057950565",
+            "extra": "mean: 70.57839999333737 usec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_make_maskout_array_core",
+            "value": 61718.489647479255,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000064493611613011444",
+            "extra": "mean: 16.20259999413065 usec\nrounds: 5"
           }
         ]
       }
