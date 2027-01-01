@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798819832085,
+  "lastUpdate": 1798821631947,
   "repoUrl": "https://github.com/cnmetlab/cnmaps",
   "entries": {
     "cnmaps Benchmark": [
@@ -3798,6 +3798,79 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000064493611613011444",
             "extra": "mean: 16.20259999413065 usec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "clarmylee92510@gmail.com",
+            "name": "Clarmy Lee",
+            "username": "Clarmy"
+          },
+          "committer": {
+            "email": "clarmylee92510@gmail.com",
+            "name": "Clarmy Lee",
+            "username": "Clarmy"
+          },
+          "distinct": true,
+          "id": "1f8f7ffa9ccaa60419f85c190752e4fb8b7dc288",
+          "message": "Merge pull request #178 from cnmetlab/dependabot/pip/sphinx-gte-8.1.3\n\nUpdate the docs requirements and builder; verify Sphinx documentation and preserve all supported Python CI coverage.",
+          "timestamp": "2027-01-02T00:38:12+08:00",
+          "tree_id": "938a80b3a1d19c05161ae9b9a97e4d9d3b2e1fd4",
+          "url": "https://github.com/cnmetlab/cnmaps/commit/1f8f7ffa9ccaa60419f85c190752e4fb8b7dc288"
+        },
+        "date": 1798821630309,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_perf.py::test_query_country_boundary",
+            "value": 65.10302482066952,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00010736493262557233",
+            "extra": "mean: 15.360269399994309 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_query_foreign_country_boundary",
+            "value": 295.16899851821506,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000029467565032762743",
+            "extra": "mean: 3.3878896666659575 msec\nrounds: 69"
+          },
+          {
+            "name": "tests/test_perf.py::test_query_province_boundary",
+            "value": 317.1256612500206,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00002639575579408617",
+            "extra": "mean: 3.153324130435487 msec\nrounds: 23"
+          },
+          {
+            "name": "tests/test_perf.py::test_draw_map_country",
+            "value": 5.971607024612496,
+            "unit": "iter/sec",
+            "range": "stddev: 0.013529871879730775",
+            "extra": "mean: 167.4591104000001 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_clip_contourf_country",
+            "value": 3.510989133013278,
+            "unit": "iter/sec",
+            "range": "stddev: 0.020148528935872007",
+            "extra": "mean: 284.82002139999736 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_maskout_core",
+            "value": 10673.99899193889,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000011802610997209368",
+            "extra": "mean: 93.68560000382331 usec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_perf.py::test_make_maskout_array_core",
+            "value": 51909.760072604724,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000069452393522507315",
+            "extra": "mean: 19.2642000001797 usec\nrounds: 5"
           }
         ]
       }
